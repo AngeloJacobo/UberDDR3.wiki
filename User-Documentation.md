@@ -11,8 +11,8 @@ The recommended way to instantiate this IP is to use the top module `rtl/ddr3_to
 | :---:        |     :---:       | 
 | CONTROLLER_CLK_PERIOD   | clock period of the controller interface in picoseconds     | 
 | DDR3_CLK_PERIOD     | clock period of the DDR3 RAM device in picoseconds which must be 1/4 of the CONTROLLER_CLK_PERIOD      |
-| ROW_BITS     | width of DDR3 row address      |
-| COL_BITS     | width of DDR3 column address      |
+| ROW_BITS     | width of DDR3 row address (use _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as guide)     |
+| COL_BITS     | width of DDR3 column address (use _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as guide)     |
 
 
 
