@@ -1,4 +1,4 @@
-This will contain the user documentation. The goal of this documentation is to enable smooth transition when using this DDR3 memory controller IP and will not elaborate on every details of the verilog design files, thus this will be as short as reasonably as possible.
+The goal of this documentation is to enable smooth transition when using this DDR3 memory controller IP and will not elaborate on every details of the verilog design files, thus this will be as short as reasonably as possible.
 
 # Specifications and Brief Description
 
