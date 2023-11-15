@@ -14,16 +14,17 @@ The recommended way to instantiate this IP is to use the top module `rtl/ddr3_to
 | ROW_BITS     | width of row address. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Possible values range from `12` to `16`.     |
 | COL_BITS     | width of column address. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Possible values range from `10` to `12`.     |
 | BA_BITS     | width of bank address. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Usual value is `3`.      |
-| DQ_BITS     | device width. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Possible values are `4`, `8`, or `16`.     |
-| LANES     | number of DDR3 device to be controlled. This depends on the DDR3 module used. |
-| WB2_ADDR_BITS | width of 2nd wishbone address bus (only relevant if SECOND_WISHBONE = 1)   |
-| WB2_DATA_BITS  | width of 2nd wishbone data bus (only relevant if SECOND_WISHBONE = 1)  |
+| DQ_BITS     | device width. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Possible values are `4`, `8`, or `16`. [1]   |
+| LANES     | number of DDR3 device to be controlled. This depends on the DDR3 module used. [1] |
+| WB2_ADDR_BITS | width of 2nd wishbone address bus for debugging (only relevant if SECOND_WISHBONE = 1)   |
+| WB2_DATA_BITS  | width of 2nd wishbone data bus for debugging (only relevant if SECOND_WISHBONE = 1)  |
 | OPT_LOWPOWER  | _has no effect yet_ |
 | OPT_BUS_ABORT  | _has no effect yet_ |
 
 **Note:**  
-[^1]: For x16 DDR3 like in Arty S7, use `DQ_BITS` of 8 and `LANES` of 2.  
-[^1]: This is the detailed note or explanation for the reference.
+[1]: For x16 DDR3 like in Arty S7, use `DQ_BITS` of 8 and `LANES` of 2. 
+
+
 
 
 
