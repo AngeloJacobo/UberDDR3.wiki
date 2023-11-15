@@ -32,7 +32,7 @@ After the parameters, connect the ports of the top module to your design. Below 
 | i_controller_clk   | clock of the controller interface with period of `CONTROLLER_CLK_PERIOD` | 
 | i_ddr3_clk   | clock of the DDR3 interface with period of `DDR3_CLK_PERIOD` | 
 | i_ref_clk   | reference clock for IDELAYCTRL primitive with frequency of 200 MHz | 
-| i_ddr3_clk_90   | clock required only if ODELAY_SUPPORTED = 0. Has a period of `DDR3_CLK_PERIOD` with 90° phase shift. | 
+| i_ddr3_clk_90   | clock required only if ODELAY_SUPPORTED = 0, otherwise can be left unconnected. Has a period of `DDR3_CLK_PERIOD` with 90° phase shift. | 
 | i_rst_n   | Active-low reset for the entire DDR3 controller and PHY | 
 
 
