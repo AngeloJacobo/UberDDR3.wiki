@@ -20,10 +20,13 @@ The recommended way to instantiate this IP is to use the top module `rtl/ddr3_to
 | WB2_DATA_BITS  | width of 2nd wishbone data bus for debugging (only relevant if SECOND_WISHBONE = 1)  |
 | OPT_LOWPOWER  | _has no effect yet_ |
 | OPT_BUS_ABORT  | _has no effect yet_ |
+| MICRON_SIM  | set to 1 if used in Micron DDR3 model to shorten power-on sequence, otherwise 0 |
+| TEST_DATAMASK | set to 1 if datamask needs to be tested on the calibration sequence, otherwise 0 |
+| ODELAY_SUPPORTED | set to 1 if ODELAYE2 primitive is supported by the FPGA, otherwise 0 [2]|
 
 **Note:**  
-[1]: For x16 DDR3 like in Arty S7, use `DQ_BITS` of 8 and `LANES` of 2. 
-
+[1]: For x16 DDR3 like in Arty S7, use `DQ_BITS` of 8 and `LANES` of 2.   
+[2]: ODELAYE2 is supported if DDR3 device is connected to an HP (High-Powered) bank of FPGA. HR (High-Rank) bank does not support ODELAYE2.
 
 
 
