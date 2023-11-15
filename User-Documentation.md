@@ -16,13 +16,25 @@ The recommended way to instantiate this IP is to use the top module `rtl/ddr3_to
 | BA_BITS     | width of bank address. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc (page 15)](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Usual value is `3`.      |
 | DQ_BITS     | device width. Use chapter _2.11 DDR3 SDRAM Addressing_ from [JEDEC DDR3 doc (page 15)](https://www.jedec.org/sites/default/files/docs/JESD79-3F.pdf) as a guide. Possible values are `4`, `8`, or `16`. [1]   |
 | LANES     | number of DDR3 device to be controlled. This depends on the DDR3 module used. [1] |
-| WB2_ADDR_BITS | width of 2nd wishbone address bus for debugging (only relevant if SECOND_WISHBONE = 1)   |
-| WB2_DATA_BITS  | width of 2nd wishbone data bus for debugging (only relevant if SECOND_WISHBONE = 1)  |
+| WB2_ADDR_BITS | width of 2nd wishbone address bus for debugging (only relevant if SECOND_WISHBONE = 1).   |
+| WB2_DATA_BITS  | width of 2nd wishbone data bus for debugging (only relevant if SECOND_WISHBONE = 1).  |
 | OPT_LOWPOWER  | _has no effect yet_ |
 | OPT_BUS_ABORT  | _has no effect yet_ |
-| MICRON_SIM  | set to 1 if used in Micron DDR3 model to shorten power-on sequence, otherwise 0 |
-| TEST_DATAMASK | set to 1 if datamask needs to be tested on the calibration sequence, otherwise 0 |
-| ODELAY_SUPPORTED | set to 1 if ODELAYE2 primitive is supported by the FPGA, otherwise 0 [2]|
+| MICRON_SIM  | set to 1 if used in Micron DDR3 model to shorten power-on sequence, otherwise 0. |
+| TEST_DATAMASK | set to 1 if datamask needs to be tested on the calibration sequence, otherwise 0. |
+| ODELAY_SUPPORTED | set to 1 if ODELAYE2 primitive is supported by the FPGA, otherwise 0. [2]|
+| SECOND_WISHBONE | set to 1 if 2nd wishbone for debugging is needed , otherwise 0.|
+
+
+After the parameters, connect the ports of the top module to your design. Below are the ports for clocks and reset:
+| Ports | Function |
+| :---:        |     :---       | 
+| i_controller_clk   | clock of the controller interface with period of `CONTROLLER_CLK_PERIOD` | 
+| i_ddr3_clk   | clock of the DDR3 interface with period of `DDR3_CLK_PERIOD` | 
+| i_ref_clk   | reference clock for IDELAYCTRL primitive with frequency of 200 MHz | 
+| i_ddr3_clk_90   | clock required only if ODELAY_SUPPORTED = 0. Has a period of `DDR3_CLK_PERIOD` with 90° phase shift. | 
+| i_rst_n   | Active-low reset for the entire DDR3 controller and PHY | 
+
 
 **Note:**  
 [1]: For x16 DDR3 like in Arty S7, use `DQ_BITS` of 8 and `LANES` of 2.   
