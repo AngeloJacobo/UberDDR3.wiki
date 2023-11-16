@@ -41,7 +41,7 @@ It is recommended to generate all these clocks from a single PLL or clock-genera
 
 ***
 
-Below are the **main wishbone ports**:
+Next are the **main wishbone ports**:
 
 | Ports | Function |
 | :---:        |     :---       | 
