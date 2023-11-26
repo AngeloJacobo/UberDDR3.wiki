@@ -119,6 +119,8 @@ Import all simulation files under [./testbench](https://github.com/AngeloJacobo/
 
 ![image](https://github.com/AngeloJacobo/DDR3_Controller/assets/87559347/817124fa-43d0-4e9f-94c4-2889614d7c87)
 
+![image](https://github.com/AngeloJacobo/DDR3_Controller/assets/87559347/06d7b4c0-cd40-4fd1-9bc3-6329237e46e3)
+
 
 # Sample Projects
 - 
