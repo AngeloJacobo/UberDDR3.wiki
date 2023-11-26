@@ -111,7 +111,7 @@ Last is the [Symbiyosys Formal Verification](https://symbiyosys.readthedocs.io/e
 
 
 # Simulation
-Import all simulation files under [./testbench](https://github.com/AngeloJacobo/DDR3_Controller/tree/main/testbench) to Vivado then run simulation.   
+Import all simulation files under [./testbench](https://github.com/AngeloJacobo/DDR3_Controller/tree/main/testbench) to Vivado then run simulation.     
 
 ![image](https://github.com/AngeloJacobo/DDR3_Controller/assets/87559347/f11afd00-ea17-4669-bebb-9f22e8ae6f6d)  
 
