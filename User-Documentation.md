@@ -1,7 +1,5 @@
-The goal of this documentation is to enable smooth transition when using this DDR3 memory controller IP and will not elaborate on every details of the verilog design files, thus this will be as short as reasonably as possible.
-
 # Specifications and Brief Description
-
+This DDR3 controller was originally designed to be used on the [10-Gigabit Ethernet Project](https://github.com/ZipCPU/eth10g) but is now being designed to be a more general memory controller with multiple supported FPGA boards. This is a 4:1 memory controller with configurable timing parameters and mode registers so it can be configured to any DDR3 memory device. The interface is the basic Wishbone.
 
 
 # Getting Started
@@ -179,3 +177,5 @@ This will run the DDR3 controller at 333 MHz (3 ns clock period) which is the [m
 
 - The [10Gb Ethernet Switch](https://github.com/ZipCPU/eth10g) project utilizes this DDR3 controller for accessing a single-rank DDR3 module (8 lanes of x8 DDR3).
 
+# Other Open-Sourced DDR3 Controllers
+(soon...)
